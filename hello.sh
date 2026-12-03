@@ -7,13 +7,12 @@ echo "hello, $username! Welcome."
 echo "how old are you.?"
 read age
 if [ "$age" -ge 18 ]; then
-	echo "adult"
+	echo "Adult"
 else
 	echo "Not yet"
 fi
-echo "my favorite food is"
-for food in rice bean plantain
+echo "My favorite foods are"
+for food in rice beans plantain
 do
 	echo "$food"
 done
-
