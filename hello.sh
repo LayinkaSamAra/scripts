@@ -4,7 +4,7 @@ date
 echo "what is your name?"
 read username
 echo "hello, $username! Welcome."
-echo "how old are you.?"
+echo "how old are you?"
 read age
 if [ "$age" -ge 18 ]; then
 	echo "Adult"
